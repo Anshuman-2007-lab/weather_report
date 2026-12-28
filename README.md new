@@ -1,0 +1,64 @@
+Weather Report from a Public API
+
+Project Description
+
+This is a Python project that fetches real-time weather forecast information for a city using the free Open-Meteo Public API.
+
+Features
+
+- Search weather by city name.
+- Find city latitude and longitude.
+- Fetch daily weather forecast.
+- Display maximum and minimum temperature.
+- Display chance of rain.
+- Display wind speed.
+- Handle unknown city errors.
+- Handle internet connection errors.
+- Handle slow server responses using timeout.
+
+Technologies Used
+
+- Python
+- Requests Library
+- Open-Meteo API
+- JSON
+
+Installation
+
+Install the Requests library:
+
+python -m pip install requests
+
+How to Run
+
+python main.py
+
+Enter a city name when prompted.
+
+Sample Output
+
+Welcome to Weather Report!
+
+Enter city name: Gorakhpur
+
+========== WEATHER REPORT ==========
+City: Gorakhpur
+Country: India
+Date: YYYY-MM-DD
+------------------------------------
+Maximum Temperature: 23.7 °C
+Minimum Temperature: 13.8 °C
+Chance of Rain: 10 %
+Maximum Wind Speed: 4.8 km/h
+====================================
+
+Note: Sample weather values are illustrative. Actual values depend on the API response.
+
+API Sources
+
+- Geocoding API: https://geocoding-api.open-meteo.com/
+- Weather API: https://open-meteo.com/
+
+Conclusion
+
+This project demonstrates how to use Python Requests, public APIs, JSON responses, and error handling.
